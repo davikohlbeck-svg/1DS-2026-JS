@@ -1,0 +1,1 @@
+alert("O carpa capim não bata no amiguinho!!!")
